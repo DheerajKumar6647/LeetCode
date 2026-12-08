@@ -2,7 +2,7 @@ class Solution {
 public:
     string resultingString(string s) {
         int n = s.size();
-        stack<char>st;
+        stack<int>st;
         for(int i=0; i<n; i++){
             
             if(!st.empty() && (abs(s[i]-st.top())%26 == 1 || abs(s[i]-st.top())%26 == 25)) st.pop();
