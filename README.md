@@ -100,6 +100,7 @@
 | [0658-find-k-closest-elements](https://github.com/DheerajKumar6647/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/DheerajKumar6647/LeetCode/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/DheerajKumar6647/LeetCode/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DheerajKumar6647/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
 |  |
@@ -125,6 +126,7 @@
 | [0866-prime-palindrome](https://github.com/DheerajKumar6647/LeetCode/tree/master/0866-prime-palindrome) |
 | [0877-stone-game](https://github.com/DheerajKumar6647/LeetCode/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/DheerajKumar6647/LeetCode/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/DheerajKumar6647/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k](https://github.com/DheerajKumar6647/LeetCode/tree/master/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/DheerajKumar6647/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -473,6 +475,7 @@
 |  |
 | ------- |
 | [0866-prime-palindrome](https://github.com/DheerajKumar6647/LeetCode/tree/master/0866-prime-palindrome) |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
 ## Primality Test
 |  |
 | ------- |
@@ -543,8 +546,25 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/DheerajKumar6647/LeetCode/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
 ## Ordered Set
 |  |
 | ------- |
 | [2363-merge-similar-items](https://github.com/DheerajKumar6647/LeetCode/tree/master/2363-merge-similar-items) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/DheerajKumar6647/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
