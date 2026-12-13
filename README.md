@@ -433,6 +433,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/DheerajKumar6647/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/DheerajKumar6647/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/DheerajKumar6647/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/DheerajKumar6647/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1980-find-unique-binary-string](https://github.com/DheerajKumar6647/LeetCode/tree/master/1980-find-unique-binary-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/DheerajKumar6647/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2182-construct-string-with-repeat-limit](https://github.com/DheerajKumar6647/LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
