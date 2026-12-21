@@ -6,7 +6,7 @@ public:
         for(int i=0; i<n; i++){
             temp += words[i];
             if(temp == s) return true;
-            if(temp.size() > s.size()) break ;
+            
         }
         return false;
     }
